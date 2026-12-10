@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloned Apps Unlocker</string>
+    <string name="desc">設定の「Cloned apps」で任意のアプリをクローンできるようにします</string>
+    <string-array name="scope">
+        <item>com.android.settings</item>
+        <item>com.motorola.launcher3</item>
+    </string-array>
+</resources>
